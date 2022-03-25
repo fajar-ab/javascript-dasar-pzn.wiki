@@ -1,3 +1,4 @@
+`source code` [02-type-data-number.js](https://github.com/fajar-ab/javascript-dasar-pzn/blob/main/02-type-data-number.js "buka")
 ```javascript
 // * tipe data number
 console.log(100);
