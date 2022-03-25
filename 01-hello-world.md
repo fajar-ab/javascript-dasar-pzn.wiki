@@ -7,7 +7,7 @@ console.log("hello world");
 // diakhiri dengan didak menggunakan titik koma
 console.log("hello world") 
 ```
-`output`
+`hasil`
 ```shell
 hello world
 hello world
