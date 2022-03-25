@@ -1,8 +1,1 @@
-```javascrip
-// diakhiri dengan titik koma
-console.log("hello world");
-
-
-// diakhiri dengan didak menggunakan titik koma
-console.log("hello world") 
-```
+[01 hello world](https://github.com/fajar-ab/javascript-dasar-pzn/wiki/01-hello-world)
